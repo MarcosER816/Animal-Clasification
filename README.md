@@ -38,9 +38,8 @@ Los tiempos se midieron en Kaggle con 2 GPU T4.
 
 | Archivo | Descripción |
 |---|---|
-| `notebooks/01_Limpieza_ImageNet15.ipynb` | Exploración y limpieza: nulos, duplicados (MD5 y hash perceptual), tamaños, clases. |
-| `notebooks/02_Final_CNN_TL_FT.ipynb` | Notebook final ejecutado: preprocesamiento, las tres técnicas, curvas, evaluación y análisis. |
-| `presentacion/Presentacion_final.pdf` | Presentación final. |
+| `notebooks/Final_CNN_TL_FT.ipynb` | Notebook final ejecutado: preprocesamiento, las tres técnicas, curvas, evaluación y análisis. |
+| `presentacion/Entrega final Clasificación de animales con ResNet-50.pptx.pdf` | Presentación final. |
 | `requirements.txt` | Dependencias para ejecutar los notebooks localmente. |
 | `qr_repositorio.png` | Código QR a este repositorio. |
 
