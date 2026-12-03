@@ -1,0 +1,11 @@
+tensorflow>=2.15
+datasets>=2.18
+numpy
+pandas
+matplotlib
+pillow
+scikit-learn
+scipy
+tqdm
+imagehash
+jupyter
